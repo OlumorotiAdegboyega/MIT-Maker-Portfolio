@@ -18,8 +18,4 @@ Then finally, I drew a game over screen and a small keep track of how many round
 
 # Reflect
 I feel this project is a really good example of my early view of engineering and creation. I still am passionate in what I build. But it is clear the younger Moroti was driven entirely by passion and not by logic, preplanning, or reason. It's best seen when playing the game and seeing what it lacks:
->> No on screen points tracking for builds
->> You can't build while the building selection is open
->> No transition between screens
->> No tutorial
->> Wonky abilities between rounds
+>> No on screen points tracking for builds. You can't build while the building selection is open. No transition between screens. No tutorial. Wonky abilities between rounds.
