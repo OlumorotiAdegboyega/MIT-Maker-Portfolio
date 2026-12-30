@@ -1,0 +1,31 @@
+name: Update Submodules
+
+on:
+  # Adds a manual "Run workflow" button in the Actions tab
+  workflow_dispatch:
+  # Automatically checks for updates every day at midnight UTC
+  schedule:
+    - cron: '0 0 * * *'
+
+# Grants permission to push the updated submodule pointer back to this repo
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main repository with submodules
+        uses: actions/checkout@v4
+        with:
+          submodules: true
+
+      - name: Pull latest changes for all submodules
+        run: git submodule update --remote --merge
+
+      - name: Commit and push updated submodule pointers
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@https://github.com"
+          git add .
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update submodules" && git push)
