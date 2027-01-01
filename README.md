@@ -29,6 +29,11 @@ than complete original development projects.
 
 Individual project READMEs explain the limitations for their respective case.
 
+## Mathematics
+
+While I understand this portfolio is focused on my build process. Math played an important part in Ecoferroquatics and for autonomous navigation has a dedicated file
+(Read Here)[https://github.com/OlumorotiAdegboyega/ecoferroquatics-mk1/blob/main/docs/control_mathematics.md]
+
 ## Project Archive
 
 [Project Archive](Project-Archive/)
